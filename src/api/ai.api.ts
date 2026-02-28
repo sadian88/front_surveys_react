@@ -1,4 +1,6 @@
-const BASE = 'https://api.fundejar.org';
+import { API_URL } from './client';
+
+const BASE = API_URL;
 
 export async function sendMessage(payload: {
   attendeeId: string;

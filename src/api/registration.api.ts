@@ -1,6 +1,7 @@
 import type { AccessValidationResponse, DocumentType, Registration, RegistrationPayload } from '../types';
+import { API_URL } from './client';
 
-const BASE = 'https://api.fundejar.org/registrations';
+const BASE = `${API_URL}/registrations`;
 
 export async function validateAccess(
   documentNumber: string,

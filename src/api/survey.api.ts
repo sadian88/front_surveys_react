@@ -1,6 +1,7 @@
 import type { PublicSurvey } from '../types';
+import { API_URL } from './client';
 
-const BASE = 'https://api.fundejar.org/admin/surveys/public';
+const BASE = `${API_URL}/admin/surveys/public`;
 
 export async function getActiveSurvey(): Promise<PublicSurvey> {
   const res = await fetch(`${BASE}/active`);
