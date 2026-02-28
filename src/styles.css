@@ -1,0 +1,81 @@
+@import url("https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@theme {
+  --color-brand-orange: #F37021;
+  --color-brand-orange-dark: #D4601C;
+  --color-brand-blue: #1A365D;
+  --color-brand-sky: #00ADEF;
+  --color-slate-50: #F7F8F9;
+  --color-slate-100: #F7F8F9;
+  --color-slate-200: #e2e8f0;
+  --color-slate-400: #999999;
+  --color-slate-600: #666666;
+  --color-slate-800: #1A365D;
+  --color-slate-900: #1A365D;
+
+  --font-sora: "Sora", "Segoe UI", Arial, sans-serif;
+
+  --animate-float-in: float-in 0.4s ease-out;
+  --animate-pulse-ring: pulse-ring 2s infinite;
+
+  @keyframes float-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes pulse-ring {
+    0% {
+      transform: scale(0.85);
+      opacity: 0.8;
+    }
+    70% {
+      transform: scale(1.05);
+      opacity: 0.3;
+    }
+    100% {
+      transform: scale(1.2);
+      opacity: 0;
+    }
+  }
+}
+
+:root {
+  --brand-orange: #F37021;
+  --brand-orange-dark: #D4601C;
+  --brand-blue: #1A365D;
+  --brand-sky: #00ADEF;
+  --brand-slate: #e2e8f0;
+  --brand-ink: #1A365D;
+  --brand-muted: #666666;
+  --card-bg: #ffffff;
+  --card-border: rgba(26, 54, 93, 0.15);
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sora);
+    background:
+      radial-gradient(760px 420px at 10% -10%, rgba(243, 112, 33, 0.1), transparent 60%),
+      radial-gradient(900px 520px at 95% 0%, rgba(26, 54, 93, 0.08), transparent 65%),
+      #F7F8F9;
+    color: var(--brand-ink);
+    min-height: 100vh;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
